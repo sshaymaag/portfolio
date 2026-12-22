@@ -5,7 +5,7 @@ const ROWS = [
   { cat: 'Quality & Delivery', tags: ['QA Testing', 'ESC/POS Thermal Printing', 'DomPDF / Docx Export', 'Git Collaboration', 'Hosting & Deployment', 'Post-Launch Maintenance'] },
   { cat: 'Certifications', tags: ['QA Testing (Entsi)', 'Relational Database (Web4Jobs)', 'Data Visualization (Web4Jobs)', 'Professional English C1 (Web4Jobs)'] },
 ]
-
+// testt
 export default function Skills() {
   return (
     <section id="skills">
